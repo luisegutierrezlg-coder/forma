@@ -1,0 +1,12 @@
+{
+  "name": "forma",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "FORMA — programa de fuerza de 12 semanas. PWA local, sin cuenta, sin servidor, sin costo.",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "start": "python3 -m http.server 5173",
+    "build": "echo 'FORMA no necesita compilarse: la carpeta del proyecto ES la app. Sube estos archivos tal cual.'"
+  }
+}
